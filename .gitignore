@@ -1,9 +1,0 @@
-node_modules/
-.env
-public/fotos/*
-!public/fotos/thor.jpg
-!public/fotos/mel.jpg
-!public/fotos/luna.jpg
-!public/fotos/bidu.jpg
-!public/fotos/mia.jpg
-!public/fotos/rex.jpg
