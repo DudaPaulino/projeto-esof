@@ -1,1 +1,0 @@
-{"name":"ong-animal","version":"1.0.0","private":true,"scripts":{"start":"node servidor.js","seed":"node seed.js"},"dependencies":{"express":"^4.21.2","pg":"^8.13.1","bcryptjs":"^2.4.3","express-session":"^1.18.1","multer":"^2.0.2","dotenv":"^16.4.7"}}
